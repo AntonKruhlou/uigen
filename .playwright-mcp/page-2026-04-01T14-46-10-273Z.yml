@@ -1,0 +1,42 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - generic [ref=e58]: Create a cart with a title and a description
+            - img [ref=e61]
+          - generic [ref=e64]:
+            - img [ref=e67]
+            - generic [ref=e72]:
+              - generic [ref=e75]: str_replace_editor
+              - generic [ref=e78]: str_replace_editor
+              - separator [ref=e79]
+              - generic [ref=e80]:
+                - paragraph [ref=e81]: "The cart component with a title and description has been created. The files are set up as follows:"
+                - list [ref=e82]:
+                  - listitem [ref=e83]:
+                    - strong [ref=e84]: /App.jsx
+                    - text: ": Entry point of the app."
+                  - listitem [ref=e85]:
+                    - strong [ref=e86]: /components/Cart.jsx
+                    - text: ": Contains the cart component with a title and description."
+        - generic [ref=e20]:
+          - textbox "Describe the React component you want to create..." [ref=e21]
+          - button [disabled] [ref=e22]:
+            - img [ref=e23]
+    - separator [ref=e26]
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - tablist [ref=e31]:
+          - tab "Preview" [selected] [ref=e32]
+          - tab "Code" [ref=e33]
+        - generic [ref=e34]:
+          - button "Sign In" [ref=e35]
+          - button "Sign Up" [ref=e36]
+      - iframe [ref=e87]:
+        - generic [ref=f3e4]:
+          - heading "Shopping Cart" [level=1] [ref=f3e5]
+          - paragraph [ref=f3e6]: This is your shopping cart where you can review your selected items.
+  - alert [ref=e48]

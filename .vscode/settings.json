@@ -1,0 +1,6 @@
+{
+  "claudeCode.environmentVariables": [
+    { "name": "ANTHROPIC_API_KEY", "value": "dial-4crqvjs2xjlo7wtc5567byjps5y" }
+  ],
+  "claudeCode.disableLoginPrompt": true
+}
